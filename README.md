@@ -2,7 +2,7 @@
 
 An Elastic Agent integration (`gemini_cli_transcripts`) that ships **Gemini CLI chat transcripts**, including subagent chats, to Elasticsearch. It maps them to ECS and the `gen_ai.*` fields, redacts secrets at ingest, and can optionally run **ML inference** on every human prompt: semantic embeddings plus NLP classification for prompt injection, jailbreaks, toxicity, risky agent actions and personal data. It ships with business and security dashboards, and its detection rules feed **Entity Analytics**: every alert carries `user.name` and `host.name`, so it adds to that developer's and workstation's risk score.
 
-> **Claude Code:** the sister integration for Claude Code transcripts and Claude Desktop logs (`claude_code_transcripts`) is in [iamhowardtheduck/claude-code-elastic](https://github.com/iamhowardtheduck/claude-code-elastic). Both use the same NLP models, so a cluster that already runs one only needs the embedding mapping for the other.
+> **Superseded.** This Gemini-only package (`gemini_cli_transcripts`) has been consolidated with the Claude Code one into a single package, **AI Assistant Transcripts** (`ai_assistant_transcripts`), in [iamhowardtheduck/ai-assistant-transcripts-elastic](https://github.com/iamhowardtheduck/ai-assistant-transcripts-elastic). It collects Gemini CLI chats, Claude Code transcripts and Claude Desktop logs, each behind its own switch, with shared dashboards and detection rules. Use that package for new installs; this repository is kept for reference and gets no further changes. To move an existing install, see "Upgrading from the separate packages" in that repository's README.
 
 > **Decks**, each in the browser (slides) or as a PDF:
 
